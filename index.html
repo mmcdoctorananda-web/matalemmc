@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Matale Medical Center</title>
+  <meta name="description" content="Matale Medical Center offers a full range of medical services including OPD, laboratory, and pharmacy with compassionate and professional care, open 24/7.">
+  <link rel="icon" type="image/png" href="assets/icons/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700&family=Inter:wght@400;600;700&family=Poppins:wght@300;400;500;600&family=Roboto+Slab:wght@400;500;600&family=Roboto:wght@300;400;500;600;700&family=Work+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <!-- Simple Preloader -->
+  <div class="preloader" id="preloader" role="status" aria-label="Loading Matale Medical Center">
+    <div class="preloader__spinner" aria-hidden="true"></div>
+    <span class="preloader__label">Loading...</span>
+  </div>
+
+  <!-- Top Info Bar -->
+  <div class="site-topbar">
+    <p class="site-topbar__text">158/3, Kings street, Matale, Sri Lanka</p>
+    <a class="site-topbar__phone" href="tel:+94662222664" aria-label="Call Matale Medical Center at +94 662 222 664">
+      +94 662 222 664
+    </a>
+  </div>
+
+  <!-- Sticky Header & Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="site-navbar">
+      <a class="site-brand" href="index.html" aria-label="Matale Medical Center Home">
+        <img src="assets/images/downloadlogo.png" alt="Matale Medical Center Logo" width="230" height="90">
+      </a>
+
+      <nav class="site-nav" aria-label="Primary Navigation">
+        <a class="site-nav__link is-active" href="index.html" aria-current="page">Home</a>
+        <a class="site-nav__link" href="pages/services.html">Our Services</a>
+        <a class="site-nav__link" href="pages/about.html">About Us</a>
+      </nav>
+
+      <a class="btn-primary site-header__cta" href="https://maps.app.goo.gl/NJ7U2VevBJKj8aqg8" target="_blank" rel="noopener noreferrer">
+        Locate Us
+      </a>
+
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-nav">
+        <svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+        <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+          <line x1="5" y1="5" x2="19" y2="19"></line>
+          <line x1="19" y1="5" x2="5" y2="19"></line>
+        </svg>
+      </button>
+    </div>
+
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile Navigation">
+      <a class="mobile-nav__link is-active" href="index.html" aria-current="page">Home</a>
+      <a class="mobile-nav__link" href="pages/services.html">Our Services</a>
+      <a class="mobile-nav__link" href="pages/about.html">About Us</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Carousel Section -->
+    <section class="hero-slider" data-hero-slider tabindex="0" aria-label="Featured Healthcare Services">
+      <div class="hero-slides">
+        <article class="hero-slide is-active" aria-hidden="false" style="background-image: url('assets/images/physician-meeting-with-patient-discuss-medical-test-results-cabinet-scaled.webp');">
+          <div class="hero-slide__content">
+            <div class="hero-slide__box">
+              <h1 class="hero-slide__title">Out Patient Department (OPD)</h1>
+              <p class="hero-slide__desc">Providing comprehensive care for patients requiring outpatient services.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="hero-slide" aria-hidden="true" style="background-image: url('assets/images/closeup-view-pharmacist-hand-taking-medicine-box-from-shelf-drug-store-scaled.webp');">
+          <div class="hero-slide__content">
+            <div class="hero-slide__box">
+              <h2 class="hero-slide__title">Pharmacy</h2>
+              <p class="hero-slide__desc">Comprehensive medication management and personalized care for your health.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="hero-slide" aria-hidden="true" style="background-image: url('assets/images/university-student-prepares-exam-by-researching-cells-microorganisms-scaled.webp');">
+          <div class="hero-slide__content">
+            <div class="hero-slide__box">
+              <h2 class="hero-slide__title">Laboratory</h2>
+              <p class="hero-slide__desc">Delivering precise, reliable, and timely diagnostic results using advanced technology and strict quality controls.</p>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <button class="hero-slider__arrow hero-slider__arrow--prev" type="button" aria-label="Previous slide">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <polyline points="15 18 9 12 15 6"></polyline>
+        </svg>
+      </button>
+
+      <button class="hero-slider__arrow hero-slider__arrow--next" type="button" aria-label="Next slide">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <polyline points="9 18 15 12 9 6"></polyline>
+        </svg>
+      </button>
+
+      <div class="hero-slider__dots" role="tablist" aria-label="Slide pagination">
+        <button class="hero-slider__dot is-active" type="button" role="tab" aria-label="Slide 1" aria-selected="true"></button>
+        <button class="hero-slider__dot" type="button" role="tab" aria-label="Slide 2" aria-selected="false"></button>
+        <button class="hero-slider__dot" type="button" role="tab" aria-label="Slide 3" aria-selected="false"></button>
+      </div>
+    </section>
+
+    <!-- Welcome & Founder Quote Section -->
+    <section class="welcome-section">
+      <div class="container">
+        <div class="welcome-header reveal">
+          <p class="section-eyebrow">Welcome To...</p>
+          <h2 class="section-title">Matale Medical Center</h2>
+          <a class="btn-primary" href="https://www.google.com/maps/place/Matale+Medical+Center/@7.4749158,80.6206987,17.8z/data=!4m6!3m5!1s0x3ae3452f399c7f91:0x9afae0a81d9a4ed!8m2!3d7.4742512!4d80.6232709!16s%2Fg%2F1q5glrn6r?hl=en-US" target="_blank" rel="noopener noreferrer">
+            Locate Us
+          </a>
+        </div>
+
+        <div class="founder-grid">
+          <div class="founder-photo reveal">
+            <img src="assets/images/WhatsApp_Image_2025-10-05_at_22.17.02_06142dcb-removebg-preview.png" alt="Prof. Ananda Chandrasekara" width="469" height="532">
+          </div>
+
+          <div class="founder-quote-wrap reveal">
+            <span class="founder-quote__icon" aria-hidden="true">
+                “
+            </span>
+            <blockquote class="founder-quote__text">
+              "Our mission is to provide the premium care you deserve at a price you can afford. We pride ourselves on combining clinical excellence with a warm, friendly smile. because healing happens best when you feel both valued and at home."
+            </blockquote>
+            <p class="founder-quote__author">- Prof. Ananda Chandrasekara</p>
+            <a class="btn-primary" href="https://edietetics.com/diet-plan/" target="_blank" rel="noopener noreferrer">
+              Plan Your Diet With Me
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Health Care Professionals  -->
+    <section class="split-section split-section--dark">
+      <div class="container">
+        <div class="split-grid split-grid--reverse">
+          <div class="split-content reveal">
+            <p class="section-eyebrow">Visit Our...</p>
+            <h2 class="section-title section-title--light">Health Care Proffesionals</h2>
+            <p class="section-copy section-copy--light">
+              Serving families across Matale, our doctors bring together years of practical experience and a patient-first approach. With structured daytime, evening, and night schedules, we make it easier to see a trusted clinician whenever your health needs attention
+            </p>
+            <a class="btn-primary" href="pages/about.html">Contact Us</a>
+          </div>
+
+          <div class="split-media reveal">
+            <img src="assets/images/dd.webp" alt="Matale Medical Center team commitment to excellence" width="612" height="408">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- <section class="schedule-section" id="doctors">
+      <div class="container">
+        <div class="schedule-header reveal">
+          <p class="section-eyebrow">Visit Our...</p>
+          <h2 class="section-title section-title--light">Health Care Professionals</h2>
+        </div>
+
+        <div class="schedule-grid">
+          <article class="schedule-card reveal">
+            <h3 class="schedule-card__day">Monday</h3>
+            <ul class="schedule-card__list">
+              <li>
+                <p class="schedule-slot__time">8.00 - 13.00</p>
+                <p class="schedule-slot__doctor">Dr. Sarath Amunugama</p>
+              </li>
+              <li>
+                <p class="schedule-slot__time">13.00-16.00</p>
+                <p class="schedule-slot__doctor">Dr. Ranjith Thennakoon</p>
+              </li>
+              <li>
+                <p class="schedule-slot__time">16.00 (Night)</p>
+                <p class="schedule-slot__doctor">Dr. Ranjith Thennakoon</p>
+              </li>
+            </ul>
+          </article>
+
+          <article class="schedule-card reveal">
+            <h3 class="schedule-card__day">Tuesday</h3>
+            <ul class="schedule-card__list">
+              <li>
+                <p class="schedule-slot__time">8.00 - 13.00</p>
+                <p class="schedule-slot__doctor">Dr. Sarath Amunugama</p>
+              </li>
+              <li>
+                <p class="schedule-slot__time">13.00 - 16.00</p>
+                <p class="schedule-slot__doctor">Dr. Ranjith Thennakoon</p>
+              </li>
+              <li>
+                <p class="schedule-slot__time">16.00 - 20.30</p>
+                <p class="schedule-slot__doctor">Dr. Ranjith Thennakoon</p>
+              </li>
+              <li>
+                <p class="schedule-slot__time">20.30 (Night)</p>
+                <p class="schedule-slot__doctor">Dr. Yoga Anthony</p>
+              </li>
+            </ul>
+          </article>
+
+          <article class="schedule-card reveal">
+            <h3 class="schedule-card__day">Wednesday</h3>
+            <ul class="schedule-card__list">
+              <li>
+                <p class="schedule-slot__time">8.00 - 13.00</p>
+                <p class="schedule-slot__doctor">Dr. Amunugama</p>
+              </li>
+              <li>
+                <p class="schedule-slot__time">13.00-16.30</p>
+                <p class="schedule-slot__doctor">Dr. Wasanthi</p>
+              </li>
+              <li>
+                <p class="schedule-slot__time">16.30 (Night)</p>
+                <p class="schedule-slot__doctor">Dr. Jayawardhana</p>
+              </li>
+            </ul>
+          </article>
+
+          <article class="schedule-card reveal">
+            <h3 class="schedule-card__day">Thursday</h3>
+            <ul class="schedule-card__list">
+              <li>
+                <p class="schedule-slot__time">8.00 - 13.00</p>
+                <p class="schedule-slot__doctor">Dr. Amunugama</p>
+              </li>
+              <li>
+                <p class="schedule-slot__time">13.00 - 16.00</p>
+                <p class="schedule-slot__doctor">Dr. Ranjith</p>
+              </li>
+              <li>
+                <p class="schedule-slot__time">16.00 - 20.30</p>
+                <p class="schedule-slot__doctor">Dr. Wajira</p>
+              </li>
+              <li>
+                <p class="schedule-slot__time">20.30 (Night)</p>
+                <p class="schedule-slot__doctor">Dr. Yoga</p>
+              </li>
+            </ul>
+          </article>
+
+          <article class="schedule-card reveal">
+            <h3 class="schedule-card__day">Friday</h3>
+            <ul class="schedule-card__list">
+              <li>
+                <p class="schedule-slot__time">8.00 - 13.00</p>
+                <p class="schedule-slot__doctor">Dr. Amunugama</p>
+              </li>
+              <li>
+                <p class="schedule-slot__time">13.00 - 16.30</p>
+                <p class="schedule-slot__doctor">Dr. Wasanthi</p>
+              </li>
+              <li>
+                <p class="schedule-slot__time">16.00 - 20.30</p>
+                <p class="schedule-slot__doctor">Dr. Wajira</p>
+              </li>
+              <li>
+                <p class="schedule-slot__time">20.30 (Night)</p>
+                <p class="schedule-slot__doctor">Dr. Yoga</p>
+              </li>
+            </ul>
+          </article>
+
+          <article class="schedule-card reveal">
+            <h3 class="schedule-card__day">Saturday</h3>
+            <ul class="schedule-card__list">
+              <li>
+                <p class="schedule-slot__time">8.00 - 13.00</p>
+                <p class="schedule-slot__doctor">Dr. Amunugama</p>
+              </li>
+              <li>
+                <p class="schedule-slot__time">13.00-16.00</p>
+                <p class="schedule-slot__doctor">Dr. Ranjith</p>
+              </li>
+              <li>
+                <p class="schedule-slot__time">16.00 (Night)</p>
+                <p class="schedule-slot__doctor">Dr. Ranjith</p>
+              </li>
+            </ul>
+          </article>
+
+          <article class="schedule-card schedule-card--sunday reveal">
+            <h3 class="schedule-card__day">Sunday</h3>
+            <ul class="schedule-card__list">
+              <li>
+                <p class="schedule-slot__time">8.00 - 13.00</p>
+                <p class="schedule-slot__doctor">Dr. Amunugama</p>
+              </li>
+              <li>
+                <p class="schedule-slot__time">13.00-16.00</p>
+                <p class="schedule-slot__doctor">Dr. Ranjith</p>
+              </li>
+              <li>
+                <p class="schedule-slot__time">16.00 (Night)</p>
+                <p class="schedule-slot__doctor">Dr. Ranjith</p>
+              </li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section> -->
+
+    <!-- Services Overview Section -->
+    <section class="split-section">
+      <div class="container">
+        <div class="split-grid">
+          <div class="split-media reveal">
+            <img src="assets/images/1395533815-612x612-1.jpg" alt="Healthcare Services at Matale Medical Center" width="612" height="363">
+          </div>
+
+          <div class="split-content reveal">
+            <p class="section-eyebrow">Quality Care for Everyone</p>
+            <h2 class="section-title">Explore Our Range of Healthcare Services</h2>
+            <p class="section-copy">
+              At Matale Medical Center, we provide a variety of healthcare services designed to cater to our community’s needs. Our team is committed to supporting your health every step of the way.
+            </p>
+            <a class="btn-primary" href="pages/services.html">View Our Services</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Who We Are Section -->
+    <section class="split-section split-section--dark">
+      <div class="container">
+        <div class="split-grid split-grid--reverse">
+          <div class="split-content reveal">
+            <p class="section-eyebrow">Who We Are</p>
+            <h2 class="section-title section-title--light">We are committed to our excellence</h2>
+            <p class="section-copy section-copy--light">
+              At Matale Medical Center, we provide high-quality, personalized healthcare by combining expert professionals with cutting-edge technology. Our mission is to empower our community in a safe, compassionate environment as we work together toward a healthier future.
+            </p>
+            <a class="btn-primary" href="pages/services.html">View Our Services</a>
+          </div>
+
+          <div class="split-media reveal">
+            <img src="assets/images/aduit.jpg" alt="Matale Medical Center team commitment to excellence" width="612" height="408">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="split-section">
+      <div class="container">
+        <div class="split-grid">
+          <div class="split-media reveal">
+            <img src="assets/images/business-man-holding-clipboard-with-why-choose-us-question-1536x1025-1.jpg" alt="Why Choose Matale Medical Center" width="1536" height="1025">
+          </div>
+
+          <div class="split-content reveal">
+            <p class="section-eyebrow">Why Choose Us</p>
+            <h2 class="section-title">Your Path to Wellness</h2>
+            <p class="section-copy">
+              Ensuring the highest standard of care and maintaining a secure environment for both patients and healthcare professionals at the Matale Medical Center remains our utmost priority.
+            </p>
+
+            <div class="feature-grid">
+              <div class="feature-item">
+                <span class="feature-item__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg>
+                </span>
+                <h3 class="feature-item__title">Affordable Pricing</h3>
+              </div>
+
+              <div class="feature-item">
+                <span class="feature-item__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg>
+                </span>
+                <h3 class="feature-item__title">Patient Centric Approach</h3>
+              </div>
+
+              <div class="feature-item">
+                <span class="feature-item__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg>
+                </span>
+                <h3 class="feature-item__title">24/7 Service</h3>
+              </div>
+
+              <div class="feature-item">
+                <span class="feature-item__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg>
+                </span>
+                <h3 class="feature-item__title">Qualified Medical Professionals</h3>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Global Footer -->
+  <footer class="site-footer">
+    <div class="site-footer__main">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a class="footer-brand__logo" href="index.html" aria-label="Matale Medical Center Home">
+              <img src="assets/images/dlogo.png" alt="Matale Medical Center Emblem" width="145" height="145">
+            </a>
+            <h2 class="footer-brand__title">Matale Medical Center</h2>
+            <p class="footer-brand__desc">
+              Your health is our priority. Matale Medical Center offers a full range of medical services, including OPD, laboratory, and pharmacy, with a focus on compassionate and professional care.
+            </p>
+          </div>
+
+          <div>
+            <h3 class="footer-heading">Useful Links</h3>
+            <ul class="footer-links">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="pages/services.html">Our Services</a></li>
+              <li><a href="pages/about.html">About Us</a></li>
+              <li><a href="https://maps.app.goo.gl/NJ7U2VevBJKj8aqg8" target="_blank" rel="noopener noreferrer">Locate Us</a></li>
+              <li><a href="pages/privacy-policy.html">Privacy Policy</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="footer-heading">Contact Info</h3>
+            <ul class="footer-contact">
+              <li class="footer-contact__item">
+                <span class="footer-contact__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                  </svg>
+                </span>
+                <div>
+                  <p class="footer-contact__label">Phone</p>
+                  <a class="footer-contact__value" href="tel:+94662222664">+94 662 222 664</a>
+                </div>
+              </li>
+
+              <li class="footer-contact__item">
+                <span class="footer-contact__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                  </svg>
+                </span>
+                <div>
+                  <p class="footer-contact__label">Email</p>
+                  <a class="footer-contact__value" href="mailto:mmcdoctorananda@gmail.com">mmcdoctorananda@gmail.com</a>
+                </div>
+              </li>
+
+              <li class="footer-contact__item">
+                <span class="footer-contact__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg>
+                </span>
+                <div>
+                  <p class="footer-contact__label">Address</p>
+                  <p class="footer-contact__value">158/3, Kings street, Matale</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="site-footer__bottom">
+      <div class="container">
+        <div class="footer-bottom__inner">
+          <p class="footer-copyright">©2027, <strong>Matale Medical Center</strong>. All Rights Reserved.</p>
+
+          <div class="footer-social" aria-label="Social media">
+            <a class="footer-social__link" href="#" data-placeholder-social aria-label="Facebook (link not yet configured)" title="Facebook">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/>
+              </svg>
+            </a>
+            <a class="footer-social__link" href="#" data-placeholder-social aria-label="Instagram (link not yet configured)" title="Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+            </a>
+            <a class="footer-social__link" href="#" data-placeholder-social aria-label="X (link not yet configured)" title="X">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+              </svg>
+            </a>
+            <a class="footer-social__link" href="#" data-placeholder-social aria-label="LinkedIn (link not yet configured)" title="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/>
+                <circle cx="4" cy="4" r="2"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

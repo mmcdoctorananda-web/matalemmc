@@ -1,0 +1,310 @@
+/* ==========================================================================
+   Matale Medical Center - Responsive Stylesheet
+   Breakpoints aligned with Elementor Kit 11: 1024px tablet, 767px mobile
+   ========================================================================== */
+
+/* Tablet (<= 1024px) */
+@media (max-width: 1024px) {
+  .site-topbar,
+  .site-navbar {
+    padding-left: 5%;
+    padding-right: 5%;
+  }
+
+  .site-topbar__text,
+  .site-topbar__phone,
+  .site-nav__link {
+    font-size: 14px;
+  }
+
+  .site-brand img {
+    height: 46px;
+  }
+
+  .hero-slider {
+    height: 380px;
+  }
+
+  .hero-slide__box {
+    max-width: 65%;
+  }
+
+  .hero-slide__title {
+    font-size: 30px;
+  }
+
+  .hero-slide__desc {
+    font-size: 16px;
+  }
+
+  .section-eyebrow {
+    font-size: 24px;
+  }
+
+  .section-title {
+    font-size: 38px;
+  }
+
+  .page-banner {
+    min-height: 340px;
+    background-attachment: scroll;
+  }
+
+  .page-banner__title {
+    font-size: 42px;
+  }
+
+  .founder-grid {
+    gap: 32px;
+  }
+
+  .schedule-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    max-width: 680px;
+  }
+
+  .schedule-card--sunday {
+    grid-column: 1 / -1;
+    max-width: 324px;
+    width: 100%;
+    margin: 0 auto;
+  }
+
+  .split-grid {
+    gap: 36px;
+  }
+
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1.2fr 0.8fr 1fr;
+    gap: 32px;
+  }
+}
+
+/* Mobile (<= 767px) */
+@media (max-width: 767px) {
+  .site-topbar {
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    min-height: auto;
+    padding: 10px 16px;
+    gap: 4px;
+  }
+
+  .site-topbar__text,
+  .site-topbar__phone {
+    font-size: 13px;
+  }
+
+  .site-navbar {
+    min-height: 58px;
+    padding: 8px 16px;
+  }
+
+  .site-brand img {
+    height: 44px;
+  }
+
+  .site-nav,
+  .site-header__cta {
+    display: none;
+  }
+
+  .nav-toggle {
+    display: inline-flex;
+  }
+
+  .hero-slider {
+    height: 220px;
+  }
+
+  .hero-slide__content {
+    padding: 18px 20px 30px;
+  }
+
+  .hero-slide__box {
+    max-width: 82%;
+  }
+
+  .hero-slide__title {
+    font-size: 20px;
+    margin-bottom: 6px;
+  }
+
+  .hero-slide__desc {
+    font-size: 13px;
+    line-height: 1.35;
+  }
+
+  .hero-slider__arrow {
+    width: 32px;
+    height: 32px;
+  }
+
+  .hero-slider__arrow--prev {
+    left: 6px;
+  }
+
+  .hero-slider__arrow--next {
+    right: 6px;
+  }
+
+  .hero-slider__arrow svg {
+    width: 20px;
+    height: 20px;
+  }
+
+  .hero-slider__dots {
+    bottom: 10px;
+    gap: 8px;
+  }
+
+  .page-banner {
+    min-height: 240px;
+    padding: 56px 16px;
+    background-attachment: scroll;
+  }
+
+  .page-banner__title {
+    font-size: 32px;
+  }
+
+  .welcome-section,
+  .schedule-section,
+  .split-section,
+  .services-grid-section,
+  .contact-section,
+  .policy-section {
+    padding: 56px 0;
+  }
+
+  .section-eyebrow {
+    font-size: 20px;
+    margin-bottom: 8px;
+  }
+
+  .section-title {
+    font-size: 30px;
+    margin-bottom: 16px;
+  }
+
+  .section-copy {
+    font-size: 16px;
+    margin-bottom: 22px;
+  }
+
+  .founder-grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .founder-photo img {
+    max-width: 300px;
+  }
+
+  .founder-quote__text,
+  .founder-quote__author {
+    font-size: 16px;
+  }
+
+  .schedule-grid {
+    grid-template-columns: 1fr;
+    max-width: 340px;
+    gap: 22px;
+  }
+
+  .schedule-card {
+    min-height: auto;
+    padding: 28px 20px;
+  }
+
+  .schedule-card--sunday {
+    grid-column: auto;
+    max-width: none;
+  }
+
+  .schedule-card__day {
+    font-size: 24px;
+    margin-bottom: 18px;
+  }
+
+  .split-grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  /* Ensure dark alternating service rows put image consistently above text on mobile */
+  .split-grid--reverse .split-media {
+    order: -1;
+  }
+
+  .feature-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .feature-item__title {
+    font-size: 18px;
+  }
+
+  .services-cards {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .service-card__img {
+    width: 150px;
+    height: 150px;
+  }
+
+  .contact-map {
+    height: 280px;
+  }
+
+  .site-footer__main {
+    padding: 64px 0 44px;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+
+  .footer-brand__logo img {
+    width: 120px;
+    height: 120px;
+  }
+
+  .footer-bottom__inner {
+    flex-direction: column;
+    text-align: center;
+    gap: 14px;
+  }
+
+  .footer-copyright {
+    font-size: 14px;
+  }
+}
+
+/* Very small phones (<= 380px) */
+@media (max-width: 380px) {
+  .hero-slider {
+    height: 200px;
+  }
+
+  .hero-slide__box {
+    max-width: 86%;
+  }
+
+  .hero-slide__title {
+    font-size: 18px;
+  }
+
+  .hero-slide__desc {
+    font-size: 12px;
+  }
+}
